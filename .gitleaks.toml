@@ -1,0 +1,3 @@
+[allowlist]
+description = "Ignore non-live demo credentials added in the demo setup commit."
+commits = ["2902962cc358d0e9bdbf544704c45baa9de6b32d"]
